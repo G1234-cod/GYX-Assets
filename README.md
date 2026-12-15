@@ -1,6 +1,6 @@
 # GYX-Assets
 
-知识库图片资源仓库（Public）。只存放已审批发布的图片与文档级元数据，文档正文由知识库（WeKnora / 本地资料库）保存。
+知识库图片资源仓库（Public）。只存放**最终进入知识库**的文档图片与文档级元数据，文档正文由知识库（WeKnora）保存。
 
 ## 分类（顶层仅三类）
 
@@ -31,8 +31,9 @@ https://cdn.jsdelivr.net/gh/G1234-cod/GYX-Assets@main/<source>/<YYYY-MM>/<docId>
 
 ## 发布条件与元数据
 
-- 文档必须先经人工审阅/审批，并逐篇判断敏感内容；仅 `visibility=public` 且已审批的文档图片进入本仓库。
-- 未入库/待审内容不上传本仓库，不设 draft/preview 目录。
+- 文档必须先经人工审阅/审批并最终进入知识库；仅“批准入库”且 `visibility=public` 的文档图片，在入库环节通过 **PicGo** 上传进入本仓库。
+- 未审批、未入库、不入库文档的图片一律不上传，留在本地；本仓库不设 draft/preview 目录。
+- 上传前把 PicGo 的存储路径（path）设为 `<source>/<YYYY-MM>/<docId>/`。
 - 含手机号、住址、账号等隐私的截图不进本公开仓库，走私有鉴权图床或仅本地保留。
 - 每个文档文件夹可放 `_manifest.json`，记录 `docId/domain/status(ingested|archived)/visibility/kb/review.approvedAt/images[].md5/path`。
 
